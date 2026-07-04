@@ -4,6 +4,10 @@
 
 BetterAsk is a Chrome extension that detects vague prompts before you send them, suggests clearer versions, learns from your editing patterns, and audits AI responses after they arrive.
 
+**🌐 Live download page:** https://unevil-warden.github.io/unevil/betterask/ — grab the
+packaged extension ([direct zip](https://unevil-warden.github.io/unevil/betterask/betterask-extension.zip))
+and see it in context on the [unEvilGenius Labs portfolio](https://unevil-warden.github.io/unevil/).
+
 ---
 
 ## Quick Start
