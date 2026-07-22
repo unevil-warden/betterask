@@ -1,0 +1,10 @@
+.git
+.github
+dist
+dist-test
+node_modules
+test
+src
+public
+scripts
+*.log

@@ -158,6 +158,10 @@ After `npm run dev` or `npm run build`, reload the extension in `chrome://extens
 
 Pull requests and pushes to `main` run TypeScript checks, a production build, and the Chromium extension smoke test through GitHub Actions.
 
+## Deploy the Landing Page
+
+The included `Dockerfile` serves the landing page and extension download on Railway or any Docker-compatible host. The container listens on the platform-provided `PORT` and exposes `/health` for health checks.
+
 ---
 
 ## Build Phases
