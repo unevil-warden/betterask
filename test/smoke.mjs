@@ -45,6 +45,7 @@ writeFileSync(contentPath, readFileSync(contentPath, 'utf8').replace('mode: "clo
 
 const results = []
 const log = (ok, msg) => { results.push(ok); console.log(`${ok ? 'PASS' : 'FAIL'}  ${msg}`) }
+const headed = process.env.BETTERASK_HEADED_TEST === '1'
 
 const TEST_HTML = `<!DOCTYPE html><html><head><title>Test</title></head>
 <body style="background:#fff">
@@ -55,9 +56,9 @@ const TEST_HTML = `<!DOCTYPE html><html><head><title>Test</title></head>
 
 const ctx = await chromium.launchPersistentContext('', {
   executablePath: findChromium(),
-  headless: true,
+  headless: !headed,
   args: [
-    '--headless=new',
+    ...(!headed ? ['--headless=new'] : []),
     `--disable-extensions-except=${EXT}`,
     `--load-extension=${EXT}`,
     '--no-sandbox',
